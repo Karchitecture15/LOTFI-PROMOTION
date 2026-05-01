@@ -1,0 +1,35 @@
+#: locale=fr
+
+## Tour
+
+### Description
+
+### Title
+tour.name = LOTFI PORMOTION
+
+## Media
+
+### Title
+panorama_E9220808_E3B4_4E4E_41D1_FC548628CD20.label = Creche 1
+panorama_E9222C1F_E3B4_4642_41E6_2691AAD48641.label = Co-working
+panorama_E92DCA46_E3B4_42C2_41CB_395E902BFD43.label = Creche 2
+panorama_E92E1672_E3B7_C2C2_41E5_68C4FB6EDD43.label = Salon
+panorama_E92E17E6_E3B4_41C2_41CE_E21C4C829C6E.label = Piscine 1
+panorama_E92E1FB0_E3B7_C25F_41E0_27578B7D5304.label = Salon 2 
+panorama_E92E257E_E3B4_C6C2_41E8_F66664192ECB.label = Sport 1
+panorama_E92E34AC_E3B7_C646_41E8_10DA961A03EC.label = Bar
+panorama_E92E436E_E3B7_C2C2_41E5_BDED812A1248.label = Entrée 
+panorama_E92E4637_E3B4_C242_41E3_60F84FB6ECBF.label = Sauna
+panorama_E92E5A5D_E3B7_C2C6_41B2_47AA1157B570.label = Babyfoot
+panorama_E92E74A4_E3B4_C647_41E7_C0DB3AA4B0AF.label = Sport 2
+panorama_E92ED4C1_E3B4_463E_41D6_C7578931AE04.label = Piscine 2
+panorama_E92ED73C_E3B4_4246_41A1_EB595F4845F1.label = Salon Bloc
+panorama_E92EDBCF_E3B4_41C2_41E7_7D8F0478128A.label = Arcade 1
+panorama_E92EE0D0_E3B4_7FDE_41D4_765857C895C1.label = Arcade 2
+panorama_E92F7DDC_E3B4_41C6_41E1_C1F71A5EBC7B.label = Biblio
+panorama_E96D2CF4_E3B4_C7C6_41E0_437A17D839D5.label = Cinema
+
+## Action
+
+### URL
+LinkBehaviour_F058D8A2_E3D4_CE42_41D3_D3FDE670FA78.source = https://lotfipromotion.com/
